@@ -63,6 +63,9 @@ li {
   width: 100%;
   float: left;
   background: #f6f9f9;
+  position: fixed;
+  top: 0;
+  z-index: 1;
 }
 
 .header-section .logo {
@@ -380,3 +383,44 @@ span {
 }
 
 /* stay-section form submit section css end here  */
+
+/* Footer-section css start here */
+
+.footer-section {
+  width: 100%;
+  float: left;
+  padding: 15px 0;
+  background: #f6f9f9;
+}
+
+.footer-section p {
+  font-size: 14px;
+  line-height: 24px;
+  font-weight: 400;
+  color: #999;
+}
+
+.social-icon {
+  text-align: right;
+}
+
+.social-icon ul li a {
+  width: 40px;
+  height: 40px;
+  background: #15a4fa;
+  font-size: 16px;
+  color: #fff;
+  padding: 5px;
+  margin-left: 10px;
+  border: 1px solid #15a4fa;
+  border-radius: 2px;
+  transition: 0.8s;
+}
+
+.social-icon ul li a:hover {
+  color: #15a4fa;
+  background: #fff;
+  /* font-size: 35px; */
+}
+
+/* Footer-section css end here */
