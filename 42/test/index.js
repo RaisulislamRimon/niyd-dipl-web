@@ -1,5 +1,7 @@
 // ====================================
+// ====================================
 // 1.A
+// ====================================
 // ====================================
 
 let name;
@@ -66,3 +68,61 @@ let second = "5";
 console.log(first == second, ", == is used");
 
 console.log(first === second, ", === is used");
+
+// ====================================
+// ====================================
+// 2.A
+// ====================================
+// ====================================
+
+// let marks = prompt("Enter your marks: ");
+let marks = 100;
+
+if (marks > 100) {
+  console.log("Invalid Marks");
+} else if (marks >= 80) {
+  console.log("Grade: A+");
+} else if (marks >= 70) {
+  console.log("Grade: A");
+} else if (marks >= 60) {
+  console.log("Grade: A-");
+} else if (marks >= 50) {
+  console.log("Grade: B");
+} else if (marks >= 40) {
+  console.log("Grade: C");
+} else if (marks < 40 && marks >= 0) {
+  console.log("Grade: F");
+} else {
+  console.log("Invalid Marks");
+}
+
+// ====================================
+// 2.B
+// ====================================
+
+for (let i = 1; i <= 100; i++) {
+  if (i % 5 == 0) {
+    console.log(i);
+  }
+}
+
+// ====================================
+// 2.C
+// ====================================
+
+function factorial(number) {
+  let result = 1;
+  for (let i = 1; i <= number; i++) {
+    result = result * i;
+  }
+  return result;
+}
+
+console.log(factorial(5));
+
+// ====================================
+// ====================================
+// 3.A
+// ====================================
+// ====================================
+
