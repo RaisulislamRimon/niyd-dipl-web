@@ -149,3 +149,49 @@ for (let i = 1; i < total_students; i++) {
 
 console.log("Name: ", highest.name);
 console.log("Marks: ", highest.marks);
+
+// ====================================
+// 3.B
+// ====================================
+
+let total = 0;
+
+for (let i = 0; i < total_students; i++) {
+  total = total + students[i].marks;
+}
+
+let average = total / students.length;
+
+console.log("Average Marks: ", average);
+
+// ====================================
+// 3.C
+// ====================================
+
+let passed_students = [];
+
+for (let i = 0; i < total_students; i++) {
+  // console.log(i);
+  // console.log(students[i]);
+  // console.log(students[i].marks);
+  if (students[i].marks >= 60) {
+    // console.log(["Students Passed"]);
+    // console.log(students[i]);
+    passed_students.push(students[i]);
+  }
+}
+
+console.log(passed_students);
+
+// ====================================
+// 3.D
+// ====================================
+
+students.forEach((student) => {
+  console.log(
+    "Student Name: ",
+    student.name,
+    ", Student Marks: ",
+    student.marks,
+  );
+});
