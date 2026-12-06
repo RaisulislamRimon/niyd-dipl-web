@@ -126,3 +126,26 @@ console.log(factorial(5));
 // ====================================
 // ====================================
 
+const students = [
+  { name: "Rahim", marks: 85 },
+  { name: "Karim", marks: 65 },
+  { name: "Sumon", marks: 92 },
+  { name: "Jamal", marks: 45 },
+];
+
+let highest = students[0];
+
+console.log(highest);
+console.log(highest.marks);
+let total_students = students.length;
+// console.log(students.length);
+console.log(total_students);
+
+for (let i = 1; i < total_students; i++) {
+  if (students[i].marks > highest.marks) {
+    highest = students[i];
+  }
+}
+
+console.log("Name: ", highest.name);
+console.log("Marks: ", highest.marks);
