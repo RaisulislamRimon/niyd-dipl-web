@@ -7,3 +7,15 @@
 .heading1 {
   font-size: 60px;
 }
+
+/* services  */
+
+.services .card:hover {
+  background-color: #4cace4;
+  color: white;
+}
+
+.services .card:hover i{
+  background-color: #4cace4;
+  color: white;
+}
